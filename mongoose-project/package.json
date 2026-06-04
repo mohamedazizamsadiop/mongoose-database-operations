@@ -1,0 +1,16 @@
+{
+  "name": "mongoose-checkpoint",
+  "version": "1.0.0",
+  "description": "Projet de point de contrôle MongoDB et Mongoose - CRUD operations",
+  "main": "myApp.js",
+  "scripts": {
+    "start": "node myApp.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["mongodb", "mongoose", "crud"],
+  "author": "",
+  "license": "ISC"
+}
